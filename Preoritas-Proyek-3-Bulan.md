@@ -4,6 +4,11 @@
 > Penyusunan Program Kerja GF2IT melalui kordinasi tim tanggal 3 Maret 2017 tentang Proyek 3 Bulan
 <!--End of Document Meta-->
 
+## Situs utama yang dipreoritaskan
+1. [x] www.juara303.com
+2. [x] www.lion303.com
+3. [x] www.palugadabet.com
+
 ## Situs Pendukung yang di Preoritaskan Tier 1 untuk program kerja 3 bulan
 1. [x] www.xtrabola.com
 2. [x] www.sepakbolaasia.com
@@ -16,6 +21,7 @@
 - Nama Domain : wwww.webslices.co
 
 @ dion
+
 **Deskripsi topik:**
 - Produk Mobil : Produk mobil baru, mobil sport, berita mobil
 - Produk Motor : Produk motor baru, motor sport, berita motor
@@ -37,6 +43,7 @@
 - http://otomotifnet.com/
 
 @Sofyan
+
 **Dekripsi Topik :**
 - membuat website yang dapat di tonton untuk semua kalangan orang banyak
 - download gratis tentang movie cinema21
@@ -49,6 +56,7 @@
 - http://ganool.bz/
 
 @Apdi
+
 **Dekripsi Topik:**
 - artikel membahas mengenai equipment, tehnik, pemain profesional , rules, etc
 - f orum diskusi mengenai equipment, pemain,tehnik,cedera, dan diskusi umum
